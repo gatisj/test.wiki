@@ -44,7 +44,7 @@ JSON file format:
 
 h1. HTML & CSS
 
-Using login page as sample: 
+Using login page (https://getbootstrap.com/docs/3.3/examples/signin/) as sample : 
 
 [[login.png]]
 
