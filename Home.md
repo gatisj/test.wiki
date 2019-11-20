@@ -9,6 +9,28 @@
 
 # C#
 
+Izveidot konsoles aplikāciju kas pieņem divus parametrus:
+1. Path ar XML failu formātā
+`
+<root>
+  <elemet>
+     <variable1>15</variable1>
+     <variable2>15</variable2>
+  </elemet>
+</root>
+`
+2. Path kur jāsaglabā json fails formātā:
+
+`
+[
+   {
+      "divided":3.4,
+      "multiplied":9
+   }
+]
+`
+
+
 # HTML & CSS
 
 Using login page as sample: 
