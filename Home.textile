@@ -41,6 +41,7 @@ JSON file format:
 ]
 </code></pre>
 
+For JSON serialization use https://www.newtonsoft.com/json
 
 h1. HTML & CSS
 
