@@ -1,0 +1,53 @@
+h1. SQL
+
+[[er.png]]
+
+# Select all policies that start before 14.11.2019
+# Select all policies that are active during period from 14.10.2019 to 14.11.2019
+# Select all parties with number of policies for each
+# Select last policy version for each policy
+
+h1. C#
+
+# Implement console application that takes as input 2 arguments:
+** Path of XML file input
+** Path to save JSON file output:
+# Implement exception handling
+# Implement unit tests
+
+divided = variable1/variable2;
+multiplied = variable1*variable2;
+
+XML file format:
+
+<pre>
+<code>
+<root>
+    <elemet>
+        <variable1>15</variable1>
+        <variable2>2</variable2>
+    </elemet>
+</root>
+</code></pre>
+
+JSON file format:
+
+<pre><code>
+[
+   {
+      "divided":7.5,
+      "multiplied":30
+   }
+]
+</code></pre>
+
+
+h1. HTML & CSS
+
+Using login page as sample: 
+
+[[login.png]]
+
+create registration page: 
+
+[[register.png]]
