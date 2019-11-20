@@ -11,14 +11,12 @@
 
 Izveidot konsoles aplikāciju kas pieņem divus parametrus:
 1. Path ar XML failu formātā
-`
-<root>
+`<root>
   <elemet>
      <variable1>15</variable1>
      <variable2>15</variable2>
   </elemet>
-</root>
-`
+</root>`
 2. Path kur jāsaglabā json fails formātā:
 
 `
